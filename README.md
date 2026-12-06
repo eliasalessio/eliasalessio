@@ -6,7 +6,7 @@
 
 ## 🧠 About Me
 
-👨‍💻 I'm a Fullstack Developer with 7+ years of experience building scalable web, mobile and cloud-based solutions.  
+👨‍💻 I'm a Fullstack Developer with 8+ years of experience building scalable web, mobile and cloud-based solutions.  
 
 🚀 Founder of [Phixi Labs](https://phixilabs.com), where I help businesses grow through custom development, eCommerce platforms and digital solutions.  
 
